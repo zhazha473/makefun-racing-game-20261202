@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TERAS RALLY — 3 cars, 8 rivals, 14 corners, 3 laps</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #14240f; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { position: relative; width: min(100vw, 160vh); }
+  canvas { display: block; width: 100%; height: auto; background: #5d8f3a; }
+  #hint {
+    position: absolute; left: 0; right: 0; bottom: -28px; text-align: center;
+    color: #cfe3b8; font: 13px system-ui, sans-serif;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="hint">TERAS RALLY — WASD / panah: gas &amp; setir &nbsp;•&nbsp; Spasi: drift &nbsp;•&nbsp; C: kamera &nbsp;•&nbsp; P: jeda &nbsp;•&nbsp; R: restart &nbsp;•&nbsp; M: suara</div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
